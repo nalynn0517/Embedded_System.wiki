@@ -65,12 +65,19 @@ Node-RED를 사용하여 조명, 온도 조절, 커튼 등의 스마트 디바�
 
 ### 5. **Raspberry Pi 버전 및 SoC 변화 분석**
 Raspberry Pi는 여러 세대를 거쳐 SoC의 성능이 크게 향상되었다. SoC(System on Chip)는 CPU, GPU, 메모리 컨트롤러 등을 하나의 칩에 통합한 시스템으로, Raspberry Pi의 성능과 전력 소비에 중요한 영향을 미친다. 버전별 SoC의 특징을 다음과 같이 요약할 수 있다.
+
 5-1. Raspberry Pi 1 (2012): Broadcom BCM2835, 700 MHz ARM1176JZF-S CPU
+
 5-2. Raspberry Pi 2 (2015): Broadcom BCM2836, 900 MHz Quad-core ARM Cortex-A7
+
 5-3. Raspberry Pi 3 (2016): Broadcom BCM2837, 1.2 GHz Quad-core ARM Cortex-A53
+
 5-4. Raspberry Pi 3 Model B+ (2018): Broadcom BCM2837B0, 1.4 GHz Quad-core ARM Cortex-A53
+
 5-5. Raspberry Pi 4 Model B (2019): Broadcom BCM2711, 1.5 GHz Quad-core ARM Cortex-A72
+
 5-6. Raspberry Pi 5 (2023): Broadcom BCM2712, 2.4 GHz quad-core ARM Cortex-A76
+
 버전이 올라갈수록 CPU 아키텍처가 업그레이드되었고, 코어 수가 증가했으며, GPU가 업그레이드되었고, RAM 용량이 확장되었으며, 연결성이 향상되었다.
 
 ### 6. **결론**
