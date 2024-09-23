@@ -52,6 +52,8 @@ IoT 구조에서는 ESP-8266, Raspberry-Pi, ESP32, Arduino 등과 같은 다양�
 4.4 **스마트 도어락 시스템** : 얼굴 인식, NFC, 모바일 앱을 이용해 문을 여닫을 수 있는 스마트 도어락 시스템을 구축한 사례다. 라즈베리파이 5와 카메라 모듈, NFC 리더, 전자 자물쇠를 사용하여 보안성과 편리성을 갖춘 도어락 시스템을 구현했다.
 
 ### 5. **Raspberry Pi 버전 및 SoC 변화 분석**
+![image](https://github.com/user-attachments/assets/86d63582-1cd7-4db0-b850-d1af23cc0e86)
+
 Raspberry Pi는 여러 세대를 거쳐 SoC의 성능이 크게 향상되었다. SoC(System on Chip)는 CPU, GPU, 메모리 컨트롤러 등을 하나의 칩에 통합한 시스템으로, Raspberry Pi의 성능과 전력 소비에 중요한 영향을 미친다. 버전별 SoC의 특징을 다음과 같이 요약할 수 있다.
 
 5-1. Raspberry Pi 1 (2012): Broadcom BCM2835, 700 MHz ARM1176JZF-S CPU
