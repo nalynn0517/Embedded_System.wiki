@@ -37,7 +37,6 @@
 
 ### 3. **임베디드 시스템 실습**
 ![image](https://github.com/user-attachments/assets/062e07fc-acd8-422f-a55a-2bd9807e25b2)
-
 IoT 구조에서는 ESP-8266, Raspberry-Pi, ESP32, Arduino 등과 같은 다양한 기기들이 서로 연결되어 데이터를 수집하고 처리하는 복합 시스템으로 설명되고, 이러한 기기들이 데이터를 원활히 교환하며 스마트 환경을 구축하게 되는 과정을 소개한다. 다음으로, ESP32와 클라이언트를 활용한 스마트 디바이스 실습을 통해 WiFi와 Bluetooth 기술을 적용하여 원격으로 장치를 제어하고 모니터링하는 실습이 있고, HTTP와 MQTT 프로토콜의 사용법을 실습하여 네트워크 게이트웨이를 통해 데이터 전송 기법을 실제로 경험할 수 있다. 프로세성 학습의 일환으로, 임베디드 시스템에서는 공통 네트워크 설정과 웹 브라우저 기반의 제어 방법을 심화하여 각각의 역할과 기능을 학습하며, WiFi와 HTTP를 통한 장치와 브라우저 간의 상호작용이 어떻게 이루어지는지에 대해 상세히 다룬다. 마지막으로, 자유 과제 예시를 통해 다양한 디바이스 간의 데이터 수집 및 분석, 그리고 네트워크 게이트웨이를 활용한 서비스들을 실습하고 이를 통해 IoT 환경에서 요구되는 복잡한 문제 해결 능력을 향상시킬 수 있다.
 
 ### 4. **라즈베리파이 프로젝트 사례 분석**
@@ -53,7 +52,6 @@ IoT 구조에서는 ESP-8266, Raspberry-Pi, ESP32, Arduino 등과 같은 다양�
 
 ### 5. **Raspberry Pi 버전 및 SoC 변화 분석**
 ![image](https://github.com/user-attachments/assets/86d63582-1cd7-4db0-b850-d1af23cc0e86)
-
 Raspberry Pi는 여러 세대를 거쳐 SoC의 성능이 크게 향상되었다. SoC(System on Chip)는 CPU, GPU, 메모리 컨트롤러 등을 하나의 칩에 통합한 시스템으로, Raspberry Pi의 성능과 전력 소비에 중요한 영향을 미친다. 버전별 SoC의 특징을 다음과 같이 요약할 수 있다.
 
 5-1. Raspberry Pi 1 (2012): Broadcom BCM2835, 700 MHz ARM1176JZF-S CPU
