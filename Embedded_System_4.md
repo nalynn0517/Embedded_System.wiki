@@ -6,6 +6,8 @@
 ![image](https://github.com/user-attachments/assets/d0b72419-c84d-4ea8-98a6-93587272bc6e)
 
 - **SPI (Serial Peripheral Interface)**: 빠른 데이터 전송(최대 10MHz)과 다중 장치 연결을 지원하는 동기식 통신. 4개의 주요 핀(MOSI, MISO, SCK, CS)을 사용하여 장치 간 통신. 고해상도 디스플레이, SD 카드와 같은 장치에 사용.
+![image](https://github.com/user-attachments/assets/9a30d858-aa8f-4e81-b3fb-fd9d11403b99)
+
 - **UART (Universal Asynchronous Receiver-Transmitter)**: 1:1 비동기식 직렬 통신. TX, RX 두 개의 핀을 사용하며, 블루투스 모듈, GPS 모듈 같은 장치와 통신에 활용됨.
 - **Raspberry Pi에서의 통신 활성화**: 라즈베리파이에서 `raspi-config`로 I2C, SPI, UART 프로토콜을 활성화 가능하며, Python 라이브러리(smbus, spidev, pySerial)를 통해 통신 구현 가능.
 
