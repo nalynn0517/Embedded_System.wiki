@@ -28,24 +28,30 @@
 - 주요 기능: SPI, I2C, UART 통신 지원.
 
 ## LED 제어 예제 (파이썬 코드)
+### 브레드보드 사용법
+- 브레드보드는 전자 부품을 연결해 회로를 구성할 수 있는 도구로, 테스트 및 프로토타입 제작에 주로 사용됨.
+- 가로줄은 전원(VCC)과 접지(GND)로 사용되며, 세로줄은 각 부품 간 연결을 위한 통로.
+
 ### GPIO 예제
 - 0을 입력했을 때
 ![GPIO0](https://github.com/user-attachments/assets/cd92f2af-0a8b-4f21-9d8c-808367a39c9d)
 - 1을 입력했을 때
 ![GPIO](https://github.com/user-attachments/assets/ac30035a-8d32-43d6-b453-b31b3f6384be)
-### 풀업 예제
-![pullup](https://github.com/user-attachments/assets/efb9592a-f8c4-497c-a707-a2d8d44c60ad)
-### 풀다운 예제
-![pulldown](https://github.com/user-attachments/assets/f6da0e31-fa58-46e2-90fc-7c01081da72a)
 
-### 브레드보드 사용법
-- 브레드보드는 전자 부품을 연결해 회로를 구성할 수 있는 도구로, 테스트 및 프로토타입 제작에 주로 사용됨.
-- 가로줄은 전원(VCC)과 접지(GND)로 사용되며, 세로줄은 각 부품 간 연결을 위한 통로.
+![스크린샷 2024-10-04 202455](https://github.com/user-attachments/assets/0981e6b6-40ed-4140-95ec-748b99b78c56)
+
 
 ### 풀업(Pull-Up) 및 풀다운(Pull-Down) 저항
 - **풀업 저항**: 전원(VCC)에 연결하여 스위치가 열렸을 때 HIGH, 닫혔을 때 LOW 상태.
 - **풀다운 저항**: GND에 연결하여 스위치가 열렸을 때 LOW, 닫혔을 때 HIGH 상태.
 - 플로팅 방지용 저항으로 사용됨.
+### 풀업 예제
+![pullup](https://github.com/user-attachments/assets/efb9592a-f8c4-497c-a707-a2d8d44c60ad)
+![스크린샷 2024-10-04 205758](https://github.com/user-attachments/assets/a00cea82-db85-4d61-8214-948f5c0cab10)
+
+### 풀다운 예제
+![pulldown](https://github.com/user-attachments/assets/f6da0e31-fa58-46e2-90fc-7c01081da72a)
+![스크린샷 2024-10-04 210506](https://github.com/user-attachments/assets/3b3459fe-ffe0-4f6a-aa43-84e3cb6e0379)
 
 ---
 
