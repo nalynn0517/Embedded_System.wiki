@@ -28,20 +28,15 @@
 - 주요 기능: SPI, I2C, UART 통신 지원.
 
 ### LED 제어 예제 (파이썬 코드)
-```python
-from gpiozero import LED
-
-led = LED(12)  # GPIO 12번 핀에 LED 연결
-
-while True:
-    number_input = int(input("Enter 0 or 1: "))  # 0 또는 1 입력
-    if number_input == 1:
-        led.on()  # 1 입력 시 LED 켜짐
-        print("LED on")
-    elif number_input == 0:
-        led.off()  # 0 입력 시 LED 꺼짐
-        print("LED off")
-```
+####GPIO 예제
+- 0을 입력했을 때
+![GPIO0](https://github.com/user-attachments/assets/cd92f2af-0a8b-4f21-9d8c-808367a39c9d)
+- 1을 입력했을 때
+![GPIO](https://github.com/user-attachments/assets/ac30035a-8d32-43d6-b453-b31b3f6384be)
+####풀업 예제
+![pullup](https://github.com/user-attachments/assets/efb9592a-f8c4-497c-a707-a2d8d44c60ad)
+####풀다운 예제
+![pulldown](https://github.com/user-attachments/assets/f6da0e31-fa58-46e2-90fc-7c01081da72a)
 
 ### 브레드보드 사용법
 - 브레드보드는 전자 부품을 연결해 회로를 구성할 수 있는 도구로, 테스트 및 프로토타입 제작에 주로 사용됨.
