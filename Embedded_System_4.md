@@ -38,9 +38,6 @@
 - 1을 입력했을 때
 ![GPIO](https://github.com/user-attachments/assets/ac30035a-8d32-43d6-b453-b31b3f6384be)
 
-![스크린샷 2024-10-04 202455](https://github.com/user-attachments/assets/0981e6b6-40ed-4140-95ec-748b99b78c56)
-
-
 ### 풀업(Pull-Up) 및 풀다운(Pull-Down) 저항
 - **풀업 저항**: 전원(VCC)에 연결하여 스위치가 열렸을 때 HIGH, 닫혔을 때 LOW 상태.
 - **풀다운 저항**: GND에 연결하여 스위치가 열렸을 때 LOW, 닫혔을 때 HIGH 상태.
