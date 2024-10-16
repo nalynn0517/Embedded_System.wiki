@@ -119,6 +119,7 @@ node-red
 ![image](https://github.com/user-attachments/assets/ec2fb12a-1549-4f95-a0a0-083e23c01f99)
 2. **GPIO LED 설정**:
    - 연결된 GPIO 핀 번호에 따라 LED의 상태를 제어합니다.
-##결과
+
+### 결과
 ![image](https://github.com/user-attachments/assets/98c0f5c2-89cc-48da-8466-867329eb0eb1)
 
