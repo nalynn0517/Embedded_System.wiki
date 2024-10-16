@@ -2,7 +2,7 @@
 
 - **저항 (Resistor)**:
   - 전류의 흐름을 제한하는 소자.
-  - **오옴의 법칙 (Ohm's Law)**: 전압(V)은 전류(I)와 저항(R)의 곱으로 정의된다.
+  - **옴의 법칙 (Ohm's Law)**: 전압(V)은 전류(I)와 저항(R)의 곱으로 정의된다.
     \[
     V = I \cdot R
     \]
@@ -77,7 +77,7 @@ try:
 
 ```
 
-# 2. Node-RED 실습
+# 2. Node-RED 연동 
 
 ## 2.1. Node-RED 설치
 
@@ -98,7 +98,7 @@ node-red
 ```
 ![node-red](https://github.com/user-attachments/assets/47b22e56-2b50-42a4-8308-3be2a8418cf8)
 
-## 2.2. GPIO LED 실습
+## 2.2. LED 실습
 
 ### Node-RED 플로우 페이지 열기
 
