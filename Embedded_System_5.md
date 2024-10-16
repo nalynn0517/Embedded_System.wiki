@@ -27,6 +27,12 @@
   - **정류 작용**: AC 신호를 DC로 변환하는 데 사용된다.
   - **다이오드의 전압-전류 특성**: 일정한 전압이 가해지면 다이오드는 순방향으로만 전류를 흐르게 한다.
 
+#파이썬 LED 실습(업데이트)
+![image](https://github.com/user-attachments/assets/2519e2b0-1a7b-4814-9cc6-1cead96e590b)
+-0을 입력했을 때
+![스크린샷 2024-10-16 214537](https://github.com/user-attachments/assets/490e5c14-64f6-4915-9bdb-370305b1bf01)
+-1을 입력했을 때 
+![image](https://github.com/user-attachments/assets/1d90e7b5-f78a-4a47-b444-b2e1d61ce51d)
 
 # DHT11 온습도 센서 제어 실습
 
