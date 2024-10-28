@@ -43,7 +43,7 @@ try:
 ## 4. 결과화면
 ![12](https://github.com/user-attachments/assets/03f996f4-06db-411d-ad46-c964efb2e48a)
 
-계속 온습도 센서를 인식하지 못하여 실습 진행이 불가하였습니다.
+코드와 GPIO 핀을 바꿔가며 실행해보았으나 계속 온습도 센서를 인식하지 못하여 실습 진행이 불가하였습니다.
 
 # Node-RED
 
