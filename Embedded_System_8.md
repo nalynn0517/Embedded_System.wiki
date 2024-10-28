@@ -38,6 +38,7 @@ Node-RED 에는 아래 이미지처럼 생성해둔다.
 ![7](https://github.com/user-attachments/assets/f1b60ba6-69b7-46ac-9dd4-a52c2c0f10b7)
 
 7. 데이터베이스도 확인해준다.
+
 ![9](https://github.com/user-attachments/assets/c037884e-c756-44e5-8883-3dfc37f92483)
 
 8. MariaDB(또는 MySQL) 데이터베이스에서 raspi_dht11 데이터베이스 안에 collect_data_red라는 테이블을 생성한다.
