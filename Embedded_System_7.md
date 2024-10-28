@@ -1,0 +1,64 @@
+# DHT11 - 라즈베리파이 4 + Node-RED 
+
+## 1. 개요
+
+DHT11은 온도와 습도를 측정할 수 있는 센서로, 라즈베리 파이와 함께 사용하여 환경 모니터링을 수행할 수 있다. 이 실습에서는 Python을 사용하여 DHT11 센서로부터 온도와 습도 데이터를 읽어오는 방법을 학습하고 이를 Node-RED와 연동한다.
+
+## 2. 필요 장비
+
+- 라즈베리 파이
+- DHT11 온습도 센서
+- 점퍼 와이어
+- Python 라이브러리: `adafruit_dht`, `board`
+
+## 3. 회로 연결
+
+1. DHT11 센서를 브레드보드에 연결합니다.
+2. DHT11의 VCC 핀을 라즈베리 파이의 3.3V 핀에 연결합니다.
+3. DHT11의 GND 핀을 라즈베리 파이의 GND 핀에 연결합니다.
+4. DHT11의 DATA 핀을 라즈베리 파이의 GPIO 4번 핀(D4)에 연결합니다.
+
+## 코드는 아래와 같다.
+
+```python
+import time
+import board
+import adafruit_dht
+
+dhtDevice = adafruit_dht.DHT11(board.D4)
+
+try:
+    while True:
+        # 온도 및 습도 값 읽기
+        temperature_c = dhtDevice.temperature        
+        temperature_f = temperature_c * (9 / 5) + 32    
+        humidity = dhtDevice.humidity
+        
+        # 값 출력
+        print(f"Temp: {temperature_f:.1f}°F / {temperature_c:.1f}°C    Humidity: {humidity}%")
+        
+        # 2초 대기
+        time.sleep(2.0)
+```
+## 4. 결과화면
+![12](https://github.com/user-attachments/assets/03f996f4-06db-411d-ad46-c964efb2e48a)
+
+계속 온습도 센서를 인식하지 못하여 실습 진행이 불가하였습니다.
+
+# Node-RED
+
+## 1. 개요
+
+DHT11 센서를 통해 온도와 습도 데이터를 수집하고, Node-RED를 사용하여 실시간으로 시각화한다.
+
+## 2. 필요 장비
+
+-Raspberry Pi (모델 상관 없음)
+-DHT11 센서
+-브레드보드 및 점퍼 와이어
+-Node-RED 설치 (Raspberry Pi에 사전 설치되어 있어야 함)
+
+Node-RED 에는 아래 이미지처럼 생성해둔다.
+![image](https://github.com/user-attachments/assets/d04831d5-7050-4d1f-89a5-8c3e7918a9ee)
+
+온습도센서의 인식오류로 인해 온도,습도가 뜨지는 않아 틀만 생성해두었습니다.
