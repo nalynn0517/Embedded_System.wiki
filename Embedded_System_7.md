@@ -42,8 +42,9 @@ try:
 ```
 ## 4. 결과화면
 ![12](https://github.com/user-attachments/assets/03f996f4-06db-411d-ad46-c964efb2e48a)
+![image](https://github.com/user-attachments/assets/ff61eb49-4c9d-4c66-b179-a4d83fb29e8a)
 
-코드와 GPIO 핀을 바꿔가며 실행해보았으나 계속 온습도 센서를 인식하지 못하여 실습 진행이 불가하였습니다.(센서 교체 후 문제해결되면 보고서 다시 올릴 예정)
+오류를 제대로 알아보려고 코드를 최대한으로 간소화시켜 GPIO핀 위치도 바꿔가며 실행해보았으나 계속 온습도 센서를 인식하지 못하는 문제가 발생하는 것 같습니다.(센서 교체 후 문제해결되면 보고서 다시 올릴 예정)
 
 # Node-RED
 
