@@ -57,10 +57,10 @@ DHT11 센서를 통해 온도와 습도 데이터를 수집하고, Node-RED를 �
 
 ## 2. 필요 장비
 
--Raspberry Pi (모델 상관 없음)
--DHT11 센서
--브레드보드 및 점퍼 와이어
--Node-RED 설치 (Raspberry Pi에 사전 설치되어 있어야 함)
+- Raspberry Pi (모델 상관 없음)
+- DHT11 센서
+- 브레드보드 및 점퍼 와이어
+- Node-RED 설치 (Raspberry Pi에 사전 설치되어 있어야 함)
 
 ## 3. 실습 진행 
 1. dht sensor 노드를 설치해준다.
