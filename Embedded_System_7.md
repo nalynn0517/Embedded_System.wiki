@@ -62,7 +62,15 @@ DHT11 센서를 통해 온도와 습도 데이터를 수집하고, Node-RED를 �
 -브레드보드 및 점퍼 와이어
 -Node-RED 설치 (Raspberry Pi에 사전 설치되어 있어야 함)
 
-Node-RED 에는 아래 이미지처럼 생성해둔다.
-![image](https://github.com/user-attachments/assets/d04831d5-7050-4d1f-89a5-8c3e7918a9ee)
-
-이 역시 온습도센서의 인식오류로 인해 온도,습도가 뜨지는 않아 틀만 생성해두었습니다.(센서 교체 후 문제해결되면 보고서 다시 올릴 예정)
+## 3. 실습 진행 
+1. dht sensor 노드를 설치해준다.
+![스크린샷 2024-10-31 133726](https://github.com/user-attachments/assets/b5147933-5a68-4a48-82c4-999575c8d63c)
+2. rpi-dht22 노드와 타임스탬프를 상세설정해준다.
+![스크린샷 2024-10-31 134320](https://github.com/user-attachments/assets/0fd9331c-73e0-4ffd-ab53-75fd3913cc16)
+![스크린샷 2024-10-31 134348](https://github.com/user-attachments/assets/4c41a9da-66a1-43f9-9a50-69d5c2685457)
+3. 연결과정을 구성하고 배포시켜준다.
+![Uploading 스크린샷 2024-10-31 135838.png…]()
+4. 대시보드에 접속하고 결과화면을 확인해준다.
+![스크린샷 2024-10-31 135614](https://github.com/user-attachments/assets/ecafbe3e-1022-4794-8ac9-c1b55248515b)
+-손으로 감쌌을 때 변화가 일어나는지도 확인해준다.(손으로 감싸니 온도와 습도 모두 증가하였다.)
+![스크린샷 2024-10-31 140302](https://github.com/user-attachments/assets/fac9a332-2891-41d0-bfbe-01f4e5f61b4d)
