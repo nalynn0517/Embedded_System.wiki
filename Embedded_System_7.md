@@ -69,7 +69,7 @@ DHT11 센서를 통해 온도와 습도 데이터를 수집하고, Node-RED를 �
 ![스크린샷 2024-10-31 134320](https://github.com/user-attachments/assets/0fd9331c-73e0-4ffd-ab53-75fd3913cc16)
 ![스크린샷 2024-10-31 134348](https://github.com/user-attachments/assets/4c41a9da-66a1-43f9-9a50-69d5c2685457)
 3. 연결과정을 구성하고 배포시켜준다.
-![Uploading 스크린샷 2024-10-31 135838.png…]()
+![스크린샷 2024-10-31 135838](https://github.com/user-attachments/assets/9ee8c6e2-eb32-4ec9-a4d3-f02489c2e601)
 4. 대시보드에 접속하고 결과화면을 확인해준다.
 ![스크린샷 2024-10-31 135614](https://github.com/user-attachments/assets/ecafbe3e-1022-4794-8ac9-c1b55248515b)
 -손으로 감쌌을 때 변화가 일어나는지도 확인해준다.(손으로 감싸니 온도와 습도 모두 증가하였다.)
