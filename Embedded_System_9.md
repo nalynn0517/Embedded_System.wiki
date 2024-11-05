@@ -29,17 +29,22 @@
 ![스크린샷 2024-11-05 220320](https://github.com/user-attachments/assets/eb081b6f-dcf2-4f91-b742-02957cb04663)
 
 ### 3. 대시보드 설정하기
+
 - USB 카메라
 ![스크린샷 2024-11-05 215906](https://github.com/user-attachments/assets/ad45a766-64da-48bc-97d4-a532eccf1824)
+
 
 - 차트 
 ![스크린샷 2024-11-05 215916](https://github.com/user-attachments/assets/ad072d1d-1dc8-4b81-8c06-d8a9a0526f23)
 
+
 - 이미지 뷰
 ![스크린샷 2024-11-05 215939](https://github.com/user-attachments/assets/5fcd1275-771b-4685-8f21-fdb6b79cde20)
 
+
 - base64
 ![스크린샷 2024-11-05 220004](https://github.com/user-attachments/assets/7ff5d6c0-2c57-455b-8d20-0f5f261df9a9)
+
 
 - 템플릿(주황색)
 ![스크린샷 2024-11-05 220046](https://github.com/user-attachments/assets/b31454df-5aa7-4ae1-8c33-c4f87c81fe03)
