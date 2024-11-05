@@ -13,8 +13,8 @@
 ## 2. 패키지 설치 
 ![스크린샷 2024-11-05 214121](https://github.com/user-attachments/assets/2df50270-677d-41f2-8586-0e7e92b1c6e4)
 
-## 3. 카메라 테스트
-![스크린샷 2024-11-05 214807](https://github.com/user-attachments/assets/5527aea5-23c4-430e-bf99-9ee2c184598a)
+## 3. 카메라 테스트이미지
+![스크린샷 2024-11-05 214817](https://github.com/user-attachments/assets/9ccda216-be3b-4a28-a138-dedb34dd41d9)
 
 - 이미지 파일이 잘 저장되었는지 확인해본다.
 ![스크린샷 2024-11-05 214744](https://github.com/user-attachments/assets/16979064-5127-42eb-83c7-a7fe197126f0)
