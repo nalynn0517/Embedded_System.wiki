@@ -44,5 +44,5 @@ Node-RED 에는 아래 이미지처럼 생성해둔다.
 8. MariaDB(또는 MySQL) 데이터베이스에서 raspi_dht11 데이터베이스 안에 collect_data_red라는 테이블을 생성한다.
 ![10](https://github.com/user-attachments/assets/47ddd5b3-7c21-44a9-8c98-bff73f56a66c)
 
-9. collect_data_red라는 테이블에 있는 데이터들을 모두 출력한다.(온습도센서 실습에 실패하여 데이터가 없습니다.)
-![11](https://github.com/user-attachments/assets/b308b21e-a2d8-4f0c-992c-a15de91fa075)
+9. collect_data_red라는 테이블에 있는 데이터들을 모두 출력한다.(온습도센서 실습에 실패-> 성공하여 데이터셋 생성됨)
+![스크린샷 2024-11-05 221502](https://github.com/user-attachments/assets/6b77e254-f1c4-4e12-a821-f3bc7ffbb9b0)
