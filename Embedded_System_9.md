@@ -51,9 +51,12 @@
 ## 5. 결과화면 
 ### PC 화면
 ![스크린샷 2024-11-05 220300](https://github.com/user-attachments/assets/e4f5eff5-4f92-46ec-abef-c1c0912981b2)
+
 ### 모바일 화면 
+
 - 방화벽을 아래의 명령어들로 설정해준다.
 ![스크린샷 2024-11-05 225459](https://github.com/user-attachments/assets/5eca16a8-3f71-471d-a5d2-49415bea3c83)
+
 - 1880 포트가 열려있어야 모바일 화면에서 접속이 가능하다.
 ![스크린샷 2024-11-05 230157](https://github.com/user-attachments/assets/d0c26969-ef8e-493b-9e6b-898805eec4e9)
 
