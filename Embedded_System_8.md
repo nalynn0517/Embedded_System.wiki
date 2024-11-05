@@ -13,7 +13,7 @@ DHT11 센서를 통해 온도와 습도 데이터를 수집하고, Node-RED를 �
 
 ## 3. Node-RED 실습
 Node-RED 에는 아래 이미지처럼 생성해둔다.
-![image](https://github.com/user-attachments/assets/d04831d5-70
+![image](https://github.com/user-attachments/assets/d04831d5-70)
 
 
 ## 4. DB 실습
