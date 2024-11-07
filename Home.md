@@ -8,3 +8,4 @@
 6. [임베디드시스템 7주차 보고서](https://github.com/nalynn0517/Embedded_System/wiki/Embedded_System_7)
 7. [임베디드시스템 8주차 보고서](https://github.com/nalynn0517/Embedded_System/wiki/Embedded_System_8)
 8. [임베디드시스템 9주차 보고서](https://github.com/nalynn0517/Embedded_System/wiki/Embedded_System_9)
+9. [임베디드시스템 개인 프로젝트](https://github.com/nalynn0517/Embedded_System/wiki/Personal-Project)
