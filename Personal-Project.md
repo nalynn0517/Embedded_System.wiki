@@ -2,7 +2,9 @@
 ```
 +------------------------+
 |                        |
-|      DHT11 센서       |
+|      DHT11 센서   
+![image](https://github.com/user-attachments/assets/344ebc5d-d5bd-4c3e-b68a-b7165ae5517e)
+    |
 | (온도 및 습도 측정)   |
 |                        |
 +-----------+------------+
