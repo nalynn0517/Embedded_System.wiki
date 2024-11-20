@@ -28,6 +28,8 @@
 
 # 프로젝트 진행도 
 ![스크린샷 2024-11-19 211130](https://github.com/user-attachments/assets/eb080a42-994c-436c-8a2a-106e71194121)
+
 푸티 로그인 오류로 원인 찾아보며 이것저것 다 해봤는데 해결되지 않아
 ![image](https://github.com/user-attachments/assets/ab3928e0-8931-457a-862a-ab97a3e802d1)
+
 CMD를 열어보니 SD 카드가(파티션 테이블의 손상으로 보임) 손상되어 명일 SD카드를 다시 받아 프로젝트를 진행할 예정입니다.
