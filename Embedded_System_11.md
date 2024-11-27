@@ -1,4 +1,4 @@
-# 영상 내용 정리
+# 영상 내용 정리 + 개인프로젝트 진행
 
 ## 1. AIoT의 개념 및 역사적 배경
 - AIoT는 인공지능(AI)과 사물인터넷(IoT)이 결합된 개념을 의미하며, 영어로 "Artifical Intelligence of Things"로 표현된다.
