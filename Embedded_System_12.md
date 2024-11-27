@@ -2,7 +2,7 @@
 
 ## Node-red 플로우 구성
 ![스크린샷 2024-11-25 225228](https://github.com/user-attachments/assets/999abb03-253c-46e3-bb29-fe9aa9d37580)
-서버는 각 프로그램에 맞게 라즈베리파이IP주소:1880 또는 3000으로 지정해준다.
+오류 확인을 쉽게 하기 위해 플로우 구성은 최대한 간단하게 해주며, 노드 서버는 각 프로그램에 맞게 라즈베리파이IP주소:1880 또는 3000으로 지정해준다.
 
 ## InfluxDB 설치
 ![image](https://github.com/user-attachments/assets/ffa36e53-c09e-47d1-a7ad-771718f8499f)
