@@ -6,12 +6,19 @@
 
 ## InfluxDB 설치
 ![image](https://github.com/user-attachments/assets/ffa36e53-c09e-47d1-a7ad-771718f8499f)
+
 설치하고 
+
 ![image](https://github.com/user-attachments/assets/f88b4fe4-a18c-4908-a223-4526fd40e853)
+
 실행되는지 확인 후 
+
 ![image](https://github.com/user-attachments/assets/6521e349-203f-4bf8-b4da-8174edbb41cc)
+
 CPU를 실험차 확인해주고
+
 ![image](https://github.com/user-attachments/assets/f0d33bb9-9341-4601-b1dd-62f334eca257)
+
 온습도 센서에서 값을 받아오는 지 확인해준다. 
 
 ## Grafana 설치
