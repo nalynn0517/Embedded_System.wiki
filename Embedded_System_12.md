@@ -22,13 +22,17 @@ CPU를 실험차 확인해주고
 온습도 센서에서 값을 받아오는 지 확인해준다. 
 
 ## Grafana 설치
-위와 같은 명령어를 통해 그라파나도 똑같이 설치해준 후 포트로 접속한다.
 ![image](https://github.com/user-attachments/assets/2bc54962-ce37-405f-b396-77ec6cd0a716)
 
-잘 설치되었는지 리스트를 확인해준다.(잘 설치되었다.)
+위와 같은 명령어를 통해 그라파나도 똑같이 설치해준 후 포트로 접속한다.
+
 ![image](https://github.com/user-attachments/assets/2837f1cb-9ac1-4894-a529-55c16a936f2a)
 
-그러나 그라파나 대시보드에 데이터가 계속 없다고 뜨는 문제가 발생하였다.(온습도 센서 연동이 안됨)
+잘 설치되었는지 리스트를 확인해준다.(잘 설치되었다.)
+
+
 ![image](https://github.com/user-attachments/assets/70af4d8d-fb66-4a4a-afc6-cfaa6884a5b1)
+
+그러나 그라파나 대시보드에 데이터가 계속 없다고 뜨는 문제가 발생하였다.(온습도 센서 연동이 안됨)
 
 계속 해결해보는 과정을 거쳐야할 듯 보인다.
