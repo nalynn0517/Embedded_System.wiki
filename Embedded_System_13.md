@@ -165,7 +165,7 @@
     ```bash
     sudo journalctl -u grafana-server
     ```
-
+아무것도 뜨지 않음.
 ---
 
 파이썬 코드를 이용해도 해결되지 않았다. 계속 다시 시도 해볼 예정이다.
