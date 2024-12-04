@@ -1,4 +1,4 @@
-# 온습도 센서 데이터 Grafana 연동 가이드
+# 온습도 센서 데이터 Grafana 연동해보기
 
 ## - 온습도 센서(DHT11)를 Raspberry Pi에서 수집하고, InfluxDB에 저장한 데이터를 Grafana를 통해 시각화하는 과정(다른 방법)
 
