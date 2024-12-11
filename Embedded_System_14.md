@@ -15,4 +15,5 @@
 ![image](https://github.com/user-attachments/assets/e862af49-de2f-4566-83f6-afd7703876d6)
 
 ## 온도와 습도에 따른 경고창 팝업도 확인해준다.
+![image](https://github.com/user-attachments/assets/302db81d-410f-4c17-9d83-8ea558e7cafb)
 ![image](https://github.com/user-attachments/assets/97465b4d-c417-4dd0-97ec-7f98be480b58)
