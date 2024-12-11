@@ -13,7 +13,3 @@
 
 ## 노드레드 플로우 구성
 ![image](https://github.com/user-attachments/assets/e862af49-de2f-4566-83f6-afd7703876d6)
-
-## 오류가 발생했던 원인
-1. 노드레드에서의 변수 타입 차이
-2. 데이터 Timestamp 문제
