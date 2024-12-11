@@ -9,7 +9,7 @@
 
 ![image](https://github.com/user-attachments/assets/d2a794e9-8822-49ad-8cbf-94f67b15c125)
 
-드디어 그라파나 서버에서 온도와 습도를 불러오는 것에 성공하였다.
+그라파나 서버에서 온도와 습도 데이터를 불러오는 것에 성공하였다.
 
 ## 노드레드 플로우 구성
 ![image](https://github.com/user-attachments/assets/e862af49-de2f-4566-83f6-afd7703876d6)
