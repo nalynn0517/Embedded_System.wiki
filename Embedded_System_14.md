@@ -13,3 +13,6 @@
 
 ## 노드레드 플로우 구성
 ![image](https://github.com/user-attachments/assets/e862af49-de2f-4566-83f6-afd7703876d6)
+
+## 경고창 팝업도 확인해준다.
+![image](https://github.com/user-attachments/assets/97465b4d-c417-4dd0-97ec-7f98be480b58)
