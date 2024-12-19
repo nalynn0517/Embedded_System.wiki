@@ -1,8 +1,8 @@
 # 임베디드 시스템 프로젝트 최종 보고서
 
 # 프로젝트 개요
-
 본 프로젝트는 라즈베리 파이(Raspberry Pi)를 활용하여 온습도 센서(DHT11)로부터 데이터를 수집하고, 이를 InfluxDB에 저장한 후, Grafana를 통해 시각화하는 것을 목표로 합니다. 또한, Node-RED를 이용하여 데이터 흐름을 관리하고, 특정 조건에 따라 경고 알림을 구현하였습니다.
+
 ![image](https://github.com/user-attachments/assets/ed83dd9e-65f2-4228-a8e9-ab5e2fb1856a)
 
 # 시스템 구성 요소
