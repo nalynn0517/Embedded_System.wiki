@@ -103,7 +103,7 @@
           ]
           client.write_points(json_body)
   ```
-# 3. InfluxDB 서버 확인 
+## 3. InfluxDB 서버 확인 
 ![influxdb3](https://github.com/user-attachments/assets/ce700491-f89b-42ef-b828-c4ed948a5d4c)
 ![influxdb4](https://github.com/user-attachments/assets/11d720ae-a606-47b4-b47d-9862aadd2ada)
 
